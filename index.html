@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Greenhouse Sill: Home Planting Guide</title>
+  <meta name="description" content="A practical home planting guide covering indoor light zones, potting soil mixes, seasonal care, and leaf troubleshooting.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vollkorn:wght@600&family=Hanken+Grotesk:wght@400;500&family=Newsreader:opsz,wght@6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container site-nav">
+      <a class="wordmark" href="index.html" aria-label="Greenhouse Sill home">Greenhouse Sill</a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#light">Light</a></li>
+          <li><a href="#calendar">Calendar</a></li>
+          <li><a href="#care">Soil &amp; Care</a></li>
+          <li><a href="#problems">Leaf Signs</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="terms.html">Terms</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 id="hero-title">Grow healthy plants in any room</h1>
+          <p class="lead">Match every window, pot, and watering routine to real light at home.</p>
+          <div class="hero-actions">
+            <a class="btn btn--primary" href="#light">Check your windows</a>
+            <a class="btn" href="#calendar">Seasonal calendar</a>
+          </div>
+        </div>
+
+        <aside class="specimen" aria-label="Window exposure reference">
+          <div class="specimen-head">
+            <span class="specimen-title">Window exposure reference</span>
+            <span class="specimen-meta">Northern hemisphere</span>
+          </div>
+          <ul class="exposure-list">
+            <li class="exposure-row">
+              <span class="exposure-dir">South window</span>
+              <span class="exposure-hours">6+ hrs direct sun</span>
+              <span class="exposure-plants">Rosemary, jade, Meyer lemon, basil</span>
+            </li>
+            <li class="exposure-row">
+              <span class="exposure-dir">West window</span>
+              <span class="exposure-hours">4 to 5 hrs warm sun</span>
+              <span class="exposure-plants">Fiddle-leaf fig, hibiscus, tomato starts</span>
+            </li>
+            <li class="exposure-row">
+              <span class="exposure-dir">East window</span>
+              <span class="exposure-hours">3 to 4 hrs morning sun</span>
+              <span class="exposure-plants">Mint, peace lily, spider plant, ferns</span>
+            </li>
+            <li class="exposure-row">
+              <span class="exposure-dir">North window</span>
+              <span class="exposure-hours">Bright shade all day</span>
+              <span class="exposure-plants">ZZ plant, cast-iron plant, pothos</span>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="light" aria-labelledby="light-heading">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="light-heading">Place plants by daily light hours</h2>
+          <p class="lead">Light intensity drops by half within one metre of the glass, so distance matters as much as window direction.</p>
+        </div>
+
+        <div class="zones-grid">
+          <article class="zone-item">
+            <div class="zone-metric">6+ hrs</div>
+            <h3>Direct sun sill</h3>
+            <p>Unobstructed south sills suit Mediterranean herbs, citrus, and desert succulents.</p>
+            <p class="note">Rotate terracotta pots a quarter turn each week for upright stems.</p>
+          </article>
+
+          <article class="zone-item">
+            <div class="zone-metric">4 hrs</div>
+            <h3>Bright indirect</h3>
+            <p>One metre back from east or west glass gives steady warmth without leaf scorch.</p>
+            <p class="note">Best zone for monstera, philodendron, rubber tree, and culinary parsley.</p>
+          </article>
+
+          <article class="zone-item">
+            <div class="zone-metric">2 hrs</div>
+            <h3>Filtered morning</h3>
+            <p>Sheer curtains or gentle dawn light keep woodland foliage lush and even.</p>
+            <p class="note">Boston fern, maidenhair, and calathea thrive when soil stays lightly damp.</p>
+          </article>
+
+          <article class="zone-item">
+            <div class="zone-metric">&lt; 1 hr</div>
+            <h3>Shaded interior</h3>
+            <p>Hallways and north corners slow growth down, cutting water demand in half.</p>
+            <p class="note">Snake plant, cast-iron plant, and pothos tolerate deep shade between waterings.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--moss" id="calendar" aria-labelledby="calendar-heading">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="calendar-heading">Twelve months at home</h2>
+          <p class="lead">Follow day length rather than fixed dates: active growth begins in spring and slows from late autumn.</p>
+        </div>
+
+        <div class="calendar-grid">
+          <div class="month-cell">
+            <span class="month-name">January</span>
+            <span class="month-task">Check for dry air</span>
+            <span class="note">Group foliage away from heaters and hold fertilizer.</span>
+          </div>
+          <div class="month-cell">
+            <span class="month-name">February</span>
+            <span class="month-task">Clean dusty leaves</span>
+            <span class="note">Wipe blades with a damp cloth as daylight lengthens.</span>
+          </div>
+          <div class="month-cell month-cell--active">
+            <span class="month-name">March</span>
+            <span class="month-task">Repot rootbound pots</span>
+            <span class="note">Step up one pot size (2 to 3 cm wider) with fresh mix.</span>
+          </div>
+          <div class="month-cell month-cell--active">
+            <span class="month-name">April</span>
+            <span class="month-task">Sow warm-season herbs</span>
+            <span class="note">Start basil, chives, and marigold seeds on sunny sills.</span>
+          </div>
+          <div class="month-cell month-cell--active">
+            <span class="month-name">May</span>
+            <span class="month-task">Begin light feeding</span>
+            <span class="note">Apply diluted balanced feed every two weeks on active growth.</span>
+          </div>
+          <div class="month-cell">
+            <span class="month-name">June</span>
+            <span class="month-task">Shade midday glass</span>
+            <span class="note">Pull tender foliage back from fierce summer afternoon sun.</span>
+          </div>
+          <div class="month-cell">
+            <span class="month-name">July</span>
+            <span class="month-task">Water early mornings</span>
+            <span class="note">Flush outdoor balcony boxes thoroughly until water drains clear.</span>
+          </div>
+          <div class="month-cell month-cell--active">
+            <span class="month-name">August</span>
+            <span class="month-task">Take stem cuttings</span>
+            <span class="note">Root pothos, rosemary, and coleus tips in clean water or perlite.</span>
+          </div>
+          <div class="month-cell month-cell--active">
+            <span class="month-name">September</span>
+            <span class="month-task">Bring patio pots inside</span>
+            <span class="note">Inspect undersides of leaves before moving tender plants indoors.</span>
+          </div>
+          <div class="month-cell">
+            <span class="month-name">October</span>
+            <span class="month-task">Taper off feeding</span>
+            <span class="note">Stop liquid fertilizer as shorter days slow new leaf buds.</span>
+          </div>
+          <div class="month-cell">
+            <span class="month-name">November</span>
+            <span class="month-task">Extend watering gaps</span>
+            <span class="note">Let top layers dry deeper before pouring in cool rooms.</span>
+          </div>
+          <div class="month-cell">
+            <span class="month-name">December</span>
+            <span class="month-task">Rest and inspect</span>
+            <span class="note">Move shade-sensitive plants closer to the brightest sill.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="care" aria-labelledby="care-heading">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="care-heading">Soil mixes and watering depth</h2>
+          <p class="lead">Every pot needs drainage holes at the base and aeration suited to how fast its roots dry.</p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="care-table">
+            <thead>
+              <tr>
+                <th>Plant group</th>
+                <th>Potting mix ratio</th>
+                <th>Dry depth before watering</th>
+                <th>Pot material</th>
+                <th>Feeding window</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Desert succulents</th>
+                <td data-label="Potting mix ratio">50% potting soil, 50% pumice or grit</td>
+                <td data-label="Dry depth">100% dry through the pot</td>
+                <td data-label="Pot material">Unglazed terracotta</td>
+                <td data-label="Feeding window">Once in late spring</td>
+              </tr>
+              <tr>
+                <th scope="row">Aroids and foliage</th>
+                <td data-label="Potting mix ratio">60% coco coir mix, 25% bark, 15% perlite</td>
+                <td data-label="Dry depth">Top 3 to 5 cm dry</td>
+                <td data-label="Pot material">Ceramic or nursery liner</td>
+                <td data-label="Feeding window">Monthly, April to August</td>
+              </tr>
+              <tr>
+                <th scope="row">Culinary herbs</th>
+                <td data-label="Potting mix ratio">75% loam-based mix, 25% perlite</td>
+                <td data-label="Dry depth">Top 2 cm dry</td>
+                <td data-label="Pot material">Terracotta window box</td>
+                <td data-label="Feeding window">Every 3 weeks in summer</td>
+              </tr>
+              <tr>
+                <th scope="row">Ferns and moisture lovers</th>
+                <td data-label="Potting mix ratio">80% moisture-retentive mix, 20% perlite</td>
+                <td data-label="Dry depth">Top 1 cm lightly damp</td>
+                <td data-label="Pot material">Glazed ceramic</td>
+                <td data-label="Feeding window">Half-strength monthly, May to July</td>
+              </tr>
+              <tr>
+                <th scope="row">Balcony fruiting pots</th>
+                <td data-label="Potting mix ratio">70% composted bark mix, 30% compost</td>
+                <td data-label="Dry depth">Top 2 to 3 cm dry</td>
+                <td data-label="Pot material">Deep fabric or wood planter</td>
+                <td data-label="Feeding window">Weekly once buds open</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--clay" id="problems" aria-labelledby="problems-heading">
+      <div class="container rows-layout">
+        <div>
+          <h2 id="problems-heading">Read what the leaves tell you</h2>
+          <p class="lead">Most indoor setbacks come from excess water in low light rather than lack of nutrients.</p>
+        </div>
+
+        <ul class="symptom-list">
+          <li class="symptom-row">
+            <h3>Yellow lower leaves</h3>
+            <p>Soil stays soggy too long or lacks drainage. Empty the saucer ten minutes after watering and let the top 4 cm dry out.</p>
+          </li>
+          <li class="symptom-row">
+            <h3>Crispy brown leaf tips</h3>
+            <p>Dry radiator heat or mineral buildup in tap water. Move pots away from vents and flush soil with filtered or rainwater.</p>
+          </li>
+          <li class="symptom-row">
+            <h3>Long, pale, leaning stems</h3>
+            <p>The plant is stretching for light. Shift the pot closer to an east or south window and pinch tall tips to encourage branching.</p>
+          </li>
+          <li class="symptom-row">
+            <h3>Soft dark stem base</h3>
+            <p>Fungal root rot from stagnant water. Unpot immediately, trim away mushy black roots, and repot in dry, airy bark mix.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--ink" aria-labelledby="rule-heading">
+      <div class="container statement-band">
+        <h2 class="statement-quote" id="rule-heading">Water the soil, never the calendar: check two centimetres down before every pour.</h2>
+        <p class="statement-sub">Warm days, active shoots, and terracotta pots dry fast; cloudy weeks and ceramic pots hold moisture twice as long.</p>
+        <a class="btn btn--on-dark" href="#care">Review soil mix ratios</a>
+      </div>
+    </section>
+
+    <section class="legal-inline" id="legal" aria-labelledby="legal-heading">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="legal-heading">Privacy and terms</h2>
+          <p class="lead">Plain-language notes on how this guide operates and how to use it safely at home.</p>
+        </div>
+
+        <div class="legal-grid">
+          <div class="legal-block">
+            <h3>Privacy summary</h3>
+            <p>This static guide sets no tracking cookies, stores no personal profiles, and sends no form submissions. Typefaces load from Google Fonts; read the full notice for details.</p>
+            <p><a href="privacy.html">Read the full Privacy Policy</a></p>
+          </div>
+          <div class="legal-block">
+            <h3>Terms summary</h3>
+            <p>All planting schedules, light estimates, and soil ratios are provided for general home gardening education. Always verify plant toxicity before placing species around pets or children.</p>
+            <p><a href="terms.html">Read the full Terms of Use</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="footer-note">Greenhouse Sill Home Planting Guide, December 2026</span>
+      <ul class="footer-links">
+        <li><a href="#light">Light Zones</a></li>
+        <li><a href="#calendar">Calendar</a></li>
+        <li><a href="#care">Soil &amp; Care</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms of Use</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

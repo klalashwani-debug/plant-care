@@ -1,0 +1,77 @@
+:root {
+  /* Garden palette (OKLCH, warm oat paper + chlorophyll green ink) */
+  --color-paper: oklch(95.8% 0.024 90);
+  --color-paper-2: oklch(92.6% 0.030 90);
+  --color-paper-3: oklch(89% 0.034 90);
+  --color-ink: oklch(23% 0.050 152);
+  --color-ink-2: oklch(33% 0.048 150);
+  --color-muted: oklch(46% 0.034 142);
+  --color-rule: oklch(83% 0.024 112);
+  --color-rule-2: oklch(68% 0.042 138);
+
+  --color-accent: oklch(46% 0.135 142);
+  --color-accent-hover: oklch(39% 0.135 142);
+  --color-accent-2: oklch(86% 0.075 128);
+  --color-accent-ink: oklch(97% 0.015 95);
+  --color-focus: oklch(46% 0.135 142);
+  --color-focus-light: oklch(86% 0.075 128);
+
+  --tint-moss: oklch(46% 0.135 142 / 0.11);
+  --tint-clay: oklch(54% 0.140 46 / 0.10);
+  --color-selection: oklch(46% 0.135 142 / 0.22);
+  --color-ink-rule: oklch(95.8% 0.024 90 / 0.22);
+  --color-ink-muted: oklch(84% 0.030 105);
+
+  /* Typography */
+  --font-display: "Vollkorn", ui-serif, Georgia, serif;
+  --font-body: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-outlier: "Newsreader", ui-serif, Georgia, serif;
+  --display-weight: 600;
+  --tracking-display: -0.014em;
+
+  /* Fluid Type Scale */
+  --text-display: clamp(2.65rem, 4.4vw, 4.5rem);
+  --text-display-s: clamp(2rem, 3.2vw, 3.25rem);
+  --text-section: clamp(1.85rem, 2.8vw, 2.9rem);
+  --text-title: clamp(1.25rem, 1.5vw, 1.5625rem);
+  --text-lead: clamp(1.125rem, 1.35vw, 1.3125rem);
+  --text-md: 1rem;
+  --text-sm: 0.875rem;
+
+  /* Spacing Scale */
+  --space-3xs: 2px;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  --space-2xl: 64px;
+  --space-3xl: 96px;
+  --space-4xl: 144px;
+
+  --section-gap-s: clamp(56px, 7vw, 96px);
+  --section-gap: clamp(72px, 9vw, 128px);
+  --section-gap-l: clamp(96px, 11vw, 156px);
+
+  /* Grid & Layout */
+  --container: 1440px;
+  --gutter: clamp(16px, 4.4vw, 64px);
+  --gap-columns: clamp(16px, 2.2vw, 32px);
+
+  /* Surfaces & Radii */
+  --radius-card: 4px;
+  --radius-pill: 999px;
+  --rule-hair: 1px;
+  --shadow-card: none;
+
+  /* Motion */
+  --dur-micro: 120ms;
+  --dur-short: 220ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Elevation */
+  --z-base: 1;
+  --z-sticky-nav: 300;
+  --z-toast: 500;
+}
